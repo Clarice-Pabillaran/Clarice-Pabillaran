@@ -21,4 +21,6 @@ I am a passionate IT student at Xavier University, driven by a curiosity for tec
 - 🌟 Completed Git & GitHub Setup 2024
 - 🔭 I’m currently working on my final API project.
 
+💡 Fun Fact: I can't sleep with the lights off :>
+
 Thanks for stopping by!
